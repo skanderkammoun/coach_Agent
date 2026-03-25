@@ -30,6 +30,8 @@ from azure.core.credentials import AzureKeyCredential
 from openai import AsyncAzureOpenAI
 
 
+import utils.transport
+import utils.session
 class MemoryAgentProxy:
     def __init__(self, memory_manager: MemoryManager, search_manager: SearchIndexManager, oai_client: AsyncAzureOpenAI, chat_model: str, instructions: str):
         self.memory = memory_manager
